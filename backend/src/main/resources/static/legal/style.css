@@ -1,0 +1,11 @@
+:root{--g:#0B6B3A;--t:#1a1f1c;--m:#5b6660;--b:#e4e9e6;--bg:#f6f8f7}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;color:var(--t);background:var(--bg)}
+header{background:var(--g);color:#fff;padding:28px 20px}header h1{margin:0 auto;max-width:760px;font-size:26px}
+header p{margin:6px auto 0;max-width:760px;opacity:.85;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:16px 20px 60px}
+h2{font-size:19px;margin:32px 0 8px;color:var(--g)}
+.note{background:#fff7df;border:1px solid #f1dc95;border-radius:10px;padding:12px 14px;font-size:14px}
+.box{background:#fff;border:1px solid var(--b);border-radius:12px;padding:14px 16px}
+a{color:var(--g)}li{margin:4px 0}small{color:var(--m)}
+nav{max-width:760px;margin:0 auto;padding:14px 20px 0;font-size:14px}nav a{margin-right:14px}
+@media (prefers-color-scheme:dark){:root{--t:#e8ece9;--m:#a4ada8;--b:#2b332e;--bg:#121614}.box{background:#1a201c}.note{background:#3a3214;border-color:#5c4e1d}}

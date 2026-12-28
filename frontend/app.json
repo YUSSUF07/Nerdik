@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Covoiturage Sénégal",
+    "slug": "covoiturage-senegal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2B6E3A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "sn.covoiturage.app",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "remote-notification"
+        ]
+      }
+    },
+    "android": {
+      "package": "sn.covoiturage.app",
+      "permissions": [
+        "POST_NOTIFICATIONS",
+        "VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "color": "#0E4D35"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5be39eca-772b-4315-b70a-1b048c97ad27"
+      }
+    },
+    "owner": "papesylla"
+  }
+}
